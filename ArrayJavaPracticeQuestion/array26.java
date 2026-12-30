@@ -7,6 +7,7 @@ Sum = 6
 
 Output:
 Number of Pairs = 3 */
+
 import java.util.Scanner;
 
 public class array26 {

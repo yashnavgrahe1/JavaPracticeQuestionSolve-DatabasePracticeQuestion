@@ -12,4 +12,3 @@ public class pattern33 {
         }
     }
 }
-// ||(()&&5<=i)

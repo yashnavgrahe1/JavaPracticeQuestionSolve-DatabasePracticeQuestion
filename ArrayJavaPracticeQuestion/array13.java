@@ -10,7 +10,7 @@ import java.util.Scanner;
 public class array13 {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
-        int a[] = { 1, 0, 5, 0, 7, 0, 9, 5 };
+        int a[] = { 1, 0, 5, 0, 7, 0, 9 };
 
         for (int i = 0; i < a.length; i++) {
             int temp;

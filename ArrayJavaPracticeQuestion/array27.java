@@ -9,6 +9,7 @@ Output:
 2 ? 2 times
 3 ? 3 times
 4 ? 1 time */
+
 import java.util.Scanner;
 
 public class array27 {
