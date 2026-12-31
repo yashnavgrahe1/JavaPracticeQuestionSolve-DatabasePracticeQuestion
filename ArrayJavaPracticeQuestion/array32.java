@@ -4,7 +4,7 @@ public class array32 {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         int a[] = new int[5];
-        System.out.print("Enter the number is : ");
+        System.out.print("Enter the 5 number is : ");
         for (int i = 0; i < a.length; i++) {
             a[i] = sc.nextInt();
         }
