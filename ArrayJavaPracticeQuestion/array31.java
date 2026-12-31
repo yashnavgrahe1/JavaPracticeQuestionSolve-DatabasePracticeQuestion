@@ -14,5 +14,6 @@ public class array31 {
             }
             System.out.print(a[i] + " ");
         }
+        sc.close();
     }
 }

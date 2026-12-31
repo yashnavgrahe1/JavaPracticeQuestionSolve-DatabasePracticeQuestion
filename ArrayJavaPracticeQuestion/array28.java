@@ -1,3 +1,10 @@
+// Input:
+// Array1 = [1, 2, 3]
+// Array2 = [2, 3, 4, 5]
+
+// Output:
+// Union Array = [1, 2, 3, 4, 5]
+
 import java.util.Arrays;
 import java.util.Scanner;
 
