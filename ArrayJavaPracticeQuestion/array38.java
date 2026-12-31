@@ -1,3 +1,10 @@
+// Question 38: Count the number of Perfect numbers in an array.
+// Asked In Practice assignment
+// Input:
+// Array = [6, 28, 10, 12, 496]
+
+// Output:
+// Count of Perfect Numbers = 3
 import java.util.Scanner;
 
 public class array38 {
