@@ -4,7 +4,6 @@
 // Array = [0, 1, 3, 4, 5, 6, 7, 9]
 
 // Output:
-// Smallest Missing Element = 2
 
 import java.util.Scanner;
 
@@ -29,7 +28,6 @@ public class array41 {
         if (!found) {
             System.out.print("The element is not found");
         }
-
         sc.close();
     }
 }
