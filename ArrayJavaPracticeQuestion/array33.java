@@ -1,3 +1,10 @@
+// Question 33: Check whether the given array is a palindrome.
+// Asked In Practice assignment
+// Input:
+// Array = [1, 2, 3, 2, 1]
+
+// Output:
+// true
 import java.util.Scanner;
 
 public class array33 {

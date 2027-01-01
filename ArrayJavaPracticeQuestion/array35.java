@@ -1,3 +1,10 @@
+// Question 35: Create a new array where each element is the square of the original.
+// Asked In Practice assignment
+// Input:
+// Array = [2, 4, 6, 8]
+
+// Output:
+// New Array = [4, 16, 36, 64]
 import java.util.Scanner;
 
 public class array35 {

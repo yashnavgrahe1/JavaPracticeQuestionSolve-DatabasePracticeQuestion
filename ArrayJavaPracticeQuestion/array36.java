@@ -1,3 +1,10 @@
+// Question 36: Replace each element with its factorial.
+// Asked In Practice assignment
+// Input:
+// Array = [3, 4, 5]
+
+// Output:
+// Array = [6, 24, 120]
 import java.util.Scanner;
 
 public class array36 {

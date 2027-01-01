@@ -1,3 +1,11 @@
+// Question 37: Count the number of prime numbers in an array.
+// Asked In Practice assignment
+// Input:
+// Array = [2, 5, 6, 9, 11]
+
+// Output:
+// Count of Prime Numbers = 3
+
 import java.util.Scanner;
 
 public class array37 {

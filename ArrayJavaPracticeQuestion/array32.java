@@ -1,3 +1,11 @@
+// Question 32: Replace all elements in the array that are multiples of 5 with the number 5 itself.
+// Asked In Practice assignment
+// Input:
+// Array = [10, 12, 15, 17, 20]
+
+// Output:
+// Array = [5, 12, 5, 17, 5]
+
 import java.util.Scanner;
 
 public class array32 {

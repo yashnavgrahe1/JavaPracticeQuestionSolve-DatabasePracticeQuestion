@@ -1,3 +1,10 @@
+// Question 34: Return the first element that repeats in the array.
+// Asked In Practice assignment
+// Input:
+// Array = [10, 5, 3, 4, 3, 5, 6]
+
+// Output:
+// First repeating element = 5
 import java.util.Scanner;
 
 public class array34 {

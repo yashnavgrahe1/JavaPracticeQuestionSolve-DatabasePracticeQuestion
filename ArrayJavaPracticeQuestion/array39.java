@@ -1,3 +1,11 @@
+// Question 39: Write a program in java to find the smallest missing element from a sorted array?
+// Asked In Practice assignment
+// Input:
+// Array = [0, 1, 3, 4, 5, 6, 7, 9]
+
+// Output:
+// Smallest Missing Element = 2
+
 import java.util.Scanner;
 
 public class array39 {

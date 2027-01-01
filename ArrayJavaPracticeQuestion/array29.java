@@ -1,3 +1,11 @@
+// Question 29: Rearrange the array so that even and odd numbers alternate. Assume the number of even and odd elements is equal.
+// Asked In Practice assignment
+// Input:
+// Array = [1, 2, 3, 4, 5, 6]
+
+// Output:
+// Array = [2, 1, 4, 3, 6, 5]
+
 import java.util.Scanner;
 
 public class array29 {
