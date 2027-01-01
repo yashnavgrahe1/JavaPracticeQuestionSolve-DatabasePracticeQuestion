@@ -4,6 +4,7 @@
 // Array = [0, 1, 3, 4, 5, 6, 7, 9]
 
 // Output:
+// Smallest Missing Element = 2
 
 import java.util.Scanner;
 
